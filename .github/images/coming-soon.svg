@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="56" viewBox="0 0 312 56" role="img" aria-label="Coming soon to Android">
+<rect width="312" height="56" rx="10" fill="#5b34c4"/>
+<path d="M34 20v9l6 4M34 16a13 13 0 1 0 0.01 0z" fill="none" stroke="#8df3d3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="35" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',sans-serif" font-size="20" font-weight="600" fill="#ffffff">Coming soon to Android</text>
+</svg>
