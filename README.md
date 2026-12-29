@@ -128,7 +128,9 @@ flowchart LR
   cloud -.-> family["Phones of the people you accept"]
 ```
 
-**Private books never leave your phone**, unless you export or back them up yourself. There are no ads and there is no tracking. To update exchange rates, the app sends a public rate service the code of a currency, such as USD, and nothing else. You can switch that off.
+**Private books never leave your phone**, unless you export or back them up yourself, or turn on the daily backup to your own Google Drive. That backup holds all your books and photos and is not encrypted, so anyone with access to that Google account can open it. In your Drive, the app can only see the files it made itself.
+
+There are no ads and there is no tracking. To get exchange rates, the app sends a public rate service the codes of currencies, such as USD, and, for the combined totals of your books, the years it needs rates for. It never sends amounts or entries. You can switch the automatic updates off.
 
 A shared book is encrypted on your phone before it is sent, and only the people in that book can read it. The server sees which accounts share a book, when, and how much data they send, but no names, amounts or notes. Photos stay on the phone that added them.
 
@@ -145,7 +147,7 @@ Spendello is being tested on Android phones and tablets now. Select **Watch**, t
 <summary><b>Do I need an account?</b></summary>
 <br>
 
-No. You only sign in, with Google, if you want to share a book.
+No. You only sign in, with Google, if you want to share a book or back up to Google Drive.
 </details>
 
 <details>
@@ -166,7 +168,7 @@ Yes. Spendello reads CSV and tab-separated files, for example from another money
 <summary><b>What if I lose my phone?</b></summary>
 <br>
 
-Private books are only on your phone, so make a backup now and then and keep the file somewhere else. Shared books come back with your Google account and the recovery code you wrote down.
+Private books are only on your phone, so turn on the daily backup to your Google Drive, or make a backup now and then and keep the file somewhere else. Shared books come back with your Google account and the recovery code you wrote down.
 </details>
 
 <details>
